@@ -1,0 +1,1 @@
+This page describes how to use Automation script for generating ContractsDynamics chart and Market Dynamics Chart 
