@@ -1,5 +1,8 @@
 This page describes how to use Automation script for generating ContractsDynamics chart and Market Dynamics Chart.
 1) the output for Contracts Dynamics and Market Dynamics requires following input files,
-   a) Revenue_MoS.xlsx which will contain "SAPBW_DOWNLOAD" sheet name
-   b) Market_Groups_Markets_Country.xlsx which has markets and company codes.
- 
+   
+   a) Market_Groups_Markets_Country.xlsx which has markets and company codes.
+   b) user is able to select raw data file after clicking over "Generate Output" button
+"Market_Groups_Markets_Country.xlsx" shouls be present at the same location with the selected raw data file.
+
+2) Same process should be followed for Contract Penetration, BoxPlot, contracts drop email sending and diffusion rate.
