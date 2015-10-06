@@ -6,3 +6,8 @@ This page describes how to use Automation script for generating ContractsDynamic
 "Market_Groups_Markets_Country.xlsx" shouls be present at the same location with the selected raw data file.
 
 2) Same process should be followed for Contract Penetration, BoxPlot, contracts drop email sending and diffusion rate.
+
+Imp Notes:
+1) Following headers should be present in the input file.
+    a)Profit Center
+    b) Current contract contract material
