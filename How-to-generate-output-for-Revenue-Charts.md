@@ -12,3 +12,4 @@ Imp Notes:
     a)Profit Center
     b) Current contract contract material
 2) for diffusion rate user needs to download product specific file pertaining data more than 3-4 years.
+3) For Contracts Drop Email sending, Please use the "Contracts_Drop-Requirements" sheet from the Dashboard Automation workbook.
