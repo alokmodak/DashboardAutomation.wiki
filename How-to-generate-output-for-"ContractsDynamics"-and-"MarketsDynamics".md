@@ -8,6 +8,7 @@ This page describes how to use Automation script for generating ContractsDynamic
 2) Same process should be followed for Contract Penetration, BoxPlot, contracts drop email sending and diffusion rate.
 
 Imp Notes:
-1) Following headers should be present in the input file.
+1) Following headers should be present in the input file for Contract Penetration.
     a)Profit Center
     b) Current contract contract material
+2) for diffusion rate user needs to download product specific file pertaining data more than 3-4 years.
