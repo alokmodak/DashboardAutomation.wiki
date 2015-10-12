@@ -15,3 +15,8 @@ Note: If excel crashes, then the code is not dumped and lost forever. Hence save
 Getting started with coding
 (11) Editor opens with Alt + F11
 (12) Functionality is split in following files/ modules:
+
+How do I add a new product to the KPI Dashboard
+(1) Pre-requisitues:
+(2) Code needs to be modified in the following modules:
+
