@@ -1,7 +1,7 @@
 Steps to be followed are as follows:
 (1) Create account on GitHub (https://github.com)
 (2) Install the GitHub for windows (https://windows.github.com/)
-(3) Add an environment variable "Dashboard_Automation" with Path for directory to be saved at.
+(3) Add an environment variable name as "Dashboard_Automation". The variable value will be the Path where the repository is created. 
 (4) Make the document trusted by checking 'Trust access to VBA project object model' in trust center settings.
 (5) Search for repository "DashboardAutomation" on GitHub.
 (6) Fork the repository.
