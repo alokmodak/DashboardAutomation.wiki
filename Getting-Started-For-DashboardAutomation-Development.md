@@ -19,7 +19,22 @@ Getting started with coding
     ii) Thisworkbook : This code contains functions for workbook close/open or enviornment variable and tooltips.
     iii) BoxPlot : this is a module which has a code for BoxPlot generation for revenue. (input files required are the same for all revenue(SAPBW download file and Market Groups file).
     iv) Constants : This module contains all the constant values like ASP values and System codes. From this module all the constants are picked up.
-    v) Contracts
+    v) ContractsJoinDropEmailSending: DashboardAutomation.xlsm contains a sheet named "Contracts_Drop-Requirements", in this sheet user requirements are mapped from email address to text body, Written Market and Country data will be filled in a new created sheet and email will be displayed with the attachment to send.
+    vi) CTS: 
+    vii) Dashboard : This module contains Operating review (KPI_Summary) generation. Different functions are written for all the input files 
+    viii) DiffusionRate: Diffusion rate will be calculated using this, To calculate Diffusion rate user must have Product specific data for more than four years. (e.g. Endura SAPBW download data from 2010 to 2015)
+    ix) ErrorMessage: All the code/inputfiles and data validation to run the code will be available in this module.
+    x) Export_Code : This module contains code to export modules in src folder under the defined variable path.
+    xi) HelpMenuUI : Tooltips code is available in this module
+    xii) Import_Code : Importing modules from src folder will be done using this module.
+    xiii) Revenue : All the Revenue chart generation functions are present in this module.
+    xiv) Send_Mail : access to outlook will be done using this module.
+    xv) Shared_Drive : Access to shared drive will be done using this function, this is used as a common function for all the modules wherever required to access shared drive.
+    xvi) UI : UI functionalities are available in this module.
+    xvii) WriteCode: This module contains a code to write code in another file and converting that file into ".xlsm".
+
+ 
+
 How do I add a new product to the KPI Dashboard
 (1) Pre-requisitues:
 (2) Code needs to be modified in the following modules:
