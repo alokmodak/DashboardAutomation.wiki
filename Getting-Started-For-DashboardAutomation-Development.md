@@ -15,8 +15,11 @@ Note: If excel crashes, then the code is not dumped and lost forever. Hence save
 Getting started with coding
 (11) Editor opens with Alt + F11
 (12) Functionality is split in following files/ modules:
-
+    i) Sheet1 (UI) : This code contains Functionalities connected to UI, after a click/rollover for any button over UI, this code will be run first. Also all the functions are called from this sheet.
+    ii) Thisworkbook : This code contains functions for workbook close/open or enviornment variable and tooltips.
+    iii) BoxPlot : this is a module which has a code for BoxPlot generation for revenue. (input files required are the same for all revenue(SAPBW download file and Market Groups file).
+    iv) Constants : This module contains all the constant values like ASP values and System codes. From this module all the constants are picked up.
+    v) Contracts
 How do I add a new product to the KPI Dashboard
 (1) Pre-requisitues:
 (2) Code needs to be modified in the following modules:
-
