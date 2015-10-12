@@ -33,8 +33,6 @@ Getting started with coding
     xvi) UI : UI functionalities are available in this module.
     xvii) WriteCode: This module contains a code to write code in another file and converting that file into ".xlsm".
 
- 
-
 How do I add a new product to the KPI Dashboard
 (1) Pre-requisitues:
 (2) Code needs to be modified in the following modules:
