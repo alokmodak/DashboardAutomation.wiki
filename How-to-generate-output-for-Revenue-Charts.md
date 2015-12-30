@@ -1,7 +1,6 @@
 This page describes how to use Automation script for generating ContractsDynamics chart and Market Dynamics Chart.
 1) the output for Contracts Dynamics and Market Dynamics requires following input files,
    
-   a) Market_Groups_Markets_Country.xlsx which has markets and company codes.
    b) user is able to select raw data file after clicking over "Generate Output" button
 "Market_Groups_Markets_Country.xlsx" shouls be present at the same location with the selected raw data file.
 
